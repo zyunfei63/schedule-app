@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="日程计划">
+  <meta name="theme-color" content="#ffffff">
+  <title>日程计划</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="header-top">
+        <h1 id="dateTitle"></h1>
+        <span id="taskCount" class="badge"></span>
+      </div>
+      <p class="subtitle" id="weekday"></p>
+    </header>
+
+    <div class="add-bar">
+      <input type="text" id="taskInput" placeholder="添加新的日程…" autocomplete="off">
+      <button id="addBtn">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 4v12M4 10h12" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <div class="empty-state" id="emptyState">
+      <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="20" stroke="#d1d5db" stroke-width="2"/>
+        <path d="M24 16v12M20 20l4 4 4-4" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p>今天还没有日程</p>
+      <span>添加一个计划开始吧</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
